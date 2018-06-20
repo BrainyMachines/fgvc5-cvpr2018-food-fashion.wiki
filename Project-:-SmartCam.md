@@ -6,3 +6,6 @@ visual surveillance i.e smart camera device
 # Hardware
 
 # Issues
+
+# References
+http://tflearn.org/
